@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://geni.readthedocs.io/en/latest/
